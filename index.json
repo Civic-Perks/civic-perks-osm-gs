@@ -4,7 +4,7 @@
   "iso": "GS",
   "name": "South Georgia and the South Sandwich Islands"
  },
- "at": "2026-12-22T04:07:58Z",
+ "at": "2026-12-25T10:54:53Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -13,12 +13,12 @@
   {
    "file": "places/part-0001.json",
    "count": 934,
-   "bytes": 66046,
+   "bytes": 66044,
    "south": -59.4624,
    "north": -53.635
   }
  ],
- "bytes": 66046,
+ "bytes": 66044,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -40,5 +40,5 @@
  "repositoryOf": 1,
  "repositoryIndex": 1,
  "transport": null,
- "cells": 595
+ "cells": 594
 }
